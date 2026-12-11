@@ -2,41 +2,33 @@
 
 Newest first. Download installers from **Releases** on this repository's main page.
 
-## 1.3.0 (next release, not published yet)
+## 1.0.0
 
-**Updates**
-- Footprint can now update itself. With **Preferences → Updates** on (the default), it checks for a new version when it starts, downloads it in the background and installs it when you close Footprint, or straight away with **Restart now**. **Check now** checks on demand. Turn the option off to stay on your current version.
+The first release of Footprint, a Windows app for sketching floor-plan areas that reads and writes AreaSketch files.
+
+**Sketches and files**
+- Opens and saves AreaSketch sketches (.xml). Saving also writes the matching .txt area summary and a PNG picture beside the sketch.
+- Open sketches straight from File Explorer (right-click → **Open with → Footprint**).
+- Wall label rows in the .txt show their area's name in the Area Type column.
+- Optional Excel step: after saving, copy the .txt summary into a workbook's Import sheet, every time or only when the workbook is first created.
+- Unsaved work is kept as a backup and offered back next time Footprint opens.
 
 **Drawing**
-- Dimensions run along their walls. Upright walls read top to bottom, and none read upside down.
-- As in AreaSketch, the drawing direction decides where dimensions go: counter-clockwise puts them inside the walls, clockwise outside. Switch any time with **Dimensions inside**.
-- While drawing, click one of the new area's dimensions to change that wall, then keep typing walls.
-- Click an empty part of the drawing to stop drawing and clear the selection.
-- An area started but left with no walls shows its name and an orange circle. Click it to start drawing, or press **Delete** (or right-click → **Delete Area**) to remove it.
-- Dimension text sizes are larger: Small, Medium and Large are now 11, 13 and 15 px.
-- New option: zoom to fit when the window is resized (Preferences → Auto-fit).
-
-**Wall labels**
-- Drag a wall label's line closer to or further from the walls; each wall's part moves on its own. Double-click a label to rename it.
-- Label lines sit on the side opposite the dimensions, and swap with them.
-- The line breaks around the label text so it reads clearly.
-- Pick the wall label colour in Preferences.
+- Type walls as a length and an arrow key, or as compass directions, bearings, turns, feet and inches, or arithmetic. Curved walls too.
+- Click a dimension to change that wall's length, including while you're still drawing the area.
+- Dimensions run along their walls (upright ones read top to bottom). As in AreaSketch, drawing counter-clockwise puts them inside the walls and clockwise outside; switch any time with **Dimensions inside**.
+- An area started but left with no walls shows its name and an orange circle; click it to draw, or press **Delete** to remove it.
+- Snap grid, zoom to fit (also when the window is resized), move, rotate, flip and layer areas.
 
 **Labels**
-- Clicking a suggested room label places it straight away (no Enter needed).
+- Room labels with suggestions from your own list; clicking a suggestion places it.
+- Wall labels name a run of walls and show its total length. Drag the line closer or further, each wall's part on its own; double-click to rename; pick their colour in Preferences.
+
+**Area types**
+- Your own list of area types with their counting rules, line and fill styles. Import them from an AreaSketchConfig.xml.
 
 **Appearance**
-- New **Appearance** section in Preferences: themes (Light, Cool grey, Warm, High contrast, Dark, Match Windows) and UI size (Small to Extra large). The drawing and saved pictures stay the same in every theme. With Dark, the window's title bar turns dark too.
+- Themes (Light, Cool grey, Warm, High contrast, Dark, Match Windows) and UI sizes. The drawing and saved pictures look the same in every theme.
 
-**Saving and files**
-- In the .txt, wall label rows now show their area's name in the Area Type column instead of "Wall".
-- Excel: new option to fill a workbook's Import sheet only when the workbook is first created.
-
-**Smaller fixes**
-- The Area types screen is wider, so line types such as Dashed and Dotted show in full.
-- The New area screen lists area types in two columns.
-- The Preferences window no longer shows a sideways scroll bar when a folder path is long.
-
-## 1.2.0
-
-- Open .xml sketches from File Explorer (right-click → **Open with → Footprint**). Opening a second sketch uses the window that's already open.
+**Updates**
+- Footprint updates itself from this page: it checks when it starts, downloads in the background and installs when you close it (or straight away with **Restart now**). Turn this off in **Preferences → Updates**, or use **Check now**.
