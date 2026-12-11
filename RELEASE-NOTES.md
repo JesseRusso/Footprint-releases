@@ -2,6 +2,11 @@
 
 Newest first. Download installers from **Releases** on this repository's main page.
 
+## 1.0.1
+
+- **Preferences → Updates:** the "Check for updates when Footprint starts" checkbox now shows. In 1.0.0 its long label squeezed the box out of view (the option was on, just hidden). Long option text in Preferences now wraps instead of being cut off.
+- The user guide is updated.
+
 ## 1.0.0
 
 The first release of Footprint, a Windows app for sketching floor-plan areas that reads and writes AreaSketch files.
